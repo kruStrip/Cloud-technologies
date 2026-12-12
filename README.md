@@ -2,10 +2,10 @@
 
 > **Пример выполненной работы — отдельный проект [LeadGuard](https://github.com/kruStrip/LeadGuard).**
 > Рабочий стенд: <https://leadguard.kotelnikova-ek.ru/app> (`owner` / `LeadGuard-demo-2026!`, синтетические данные).
-> Что сделано, как это закрывает уроки 4–7 и где лежат доказательства — [`work/README.md`](work/README.md).
+> Что сделано, как это закрывает уроки 3–7 и где лежат доказательства — [`work/README.md`](work/README.md).
 > В этом репозитории находятся только выданные задания и критерии: кода, конфигураций и запущенной инфраструктуры здесь нет.
 
-Самостоятельные работы к урокам 4–7 курса **«Проектирование и развёртывание облачной инфраструктуры предприятия в Yandex Cloud»**.
+Самостоятельные работы к урокам 3–7 курса **«Проектирование и развёртывание облачной инфраструктуры предприятия в Yandex Cloud»**.
 
 Учебный проект: вымышленное торговое предприятие **«УчебТорг»**. Все адреса, идентификаторы, ключи и суммы в работах — учебные. Документы не требуют реальных персональных данных и платёжных реквизитов.
 
@@ -17,6 +17,8 @@
 | 5 | Virtual Private Cloud: сеть, подсети, CIDR, маршрутизация | [Задание](lesson-05/samostoyatelnaya-rabota.md) · [DOCX](lesson-05/Urok-05-Samostoyatelnaya-rabota.docx) | [Ответы](lesson-05/otvety-i-kriterii.md) · [DOCX](lesson-05/Urok-05-Otvety-i-kriterii.docx) |
 | 6 | Сетевая безопасность: Security Groups, DDoS, WAF, ARL | [Задание](lesson-06/samostoyatelnaya-rabota.md) · [DOCX](lesson-06/Urok-06-Samostoyatelnaya-rabota.docx) | [Ответы](lesson-06/otvety-i-kriterii.md) · [DOCX](lesson-06/Urok-06-Otvety-i-kriterii.docx) |
 | 7 | Compute Cloud: ВМ Ubuntu, диагностика, MTU, SSH, стоимость | [Задание](lesson-07/samostoyatelnaya-rabota.md) · [DOCX](lesson-07/Urok-07-Samostoyatelnaya-rabota.docx) | [Ответы](lesson-07/otvety-i-kriterii.md) · [DOCX](lesson-07/Urok-07-Otvety-i-kriterii.docx) |
+
+Отчёт по практическому заданию §28 (урок 3) лежит в папке [`work/`](work/): [`leadguard-urok03.docx`](work/leadguard-urok03.docx) · [`leadguard-urok03.pdf`](work/leadguard-urok03.pdf). Это проектирование информационной системы LeadGuard по 13 пунктам §28 с полной структурой проекта в приложении А; новые платные ресурсы в работе не создавались.
 
 ## Как пользоваться
 
